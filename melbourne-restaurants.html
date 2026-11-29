@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melbourne Restaurants: How to shortlist, compare and book</title>
+<meta name="description" content="Melbourne Restaurants: Compare categories, suburbs and booking checks before you commit to a table. Compare options, costs, timing and practical checks before you.">
+<link rel="canonical" href="http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Melbourne Restaurants: How to shortlist, compare and book">
+<meta property="og:description" content="Melbourne Restaurants: Compare categories, suburbs and booking checks before you commit to a table. Compare options, costs, timing and practical checks before you.">
+<meta property="og:url" content="http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html/">
+<meta property="og:image" content="http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/melbourne-restaurants.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1a1208;
+  --muted:#6b5f52;
+  --line:#d9cfc4;
+  --bg:#f9f5ef;
+  --paper:#fffdf9;
+  --accent:#7a1f2e;
+  --accent-lt:#f5eaec;
+  --chip:#f3ede4;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  font-family:'Source Serif 4',Georgia,'Times New Roman',serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.78;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:740px;margin:0 auto;padding:0 22px;}
+
+/* ---- Header ---- */
+header.top{
+  background:var(--paper);
+  border-bottom:3px solid var(--ink);
+  padding:36px 0 28px;
+}
+.kicker{
+  display:inline-block;
+  font-family:'Source Serif 4',Georgia,serif;
+  font-variant:small-caps;
+  font-size:.8rem;
+  font-weight:600;
+  letter-spacing:.14em;
+  text-transform:lowercase;
+  color:var(--accent);
+  border-top:2px solid var(--accent);
+  border-bottom:1px solid var(--accent);
+  padding:3px 0;
+  margin-bottom:.6em;
+}
+h1{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:2.55rem;
+  line-height:1.14;
+  font-weight:900;
+  letter-spacing:-.01em;
+  margin:.3em 0 .4em;
+  color:var(--ink);
+}
+.updated{
+  font-size:.8rem;
+  color:var(--muted);
+  font-style:italic;
+  letter-spacing:.02em;
+}
+
+/* ---- Main ---- */
+main{padding:32px 0 14px;}
+
+/* ---- Hero ---- */
+figure.hero{margin:0 0 24px;border-top:2px solid var(--line);}
+.hero img{width:100%;height:auto;max-height:380px;object-fit:cover;display:block;}
+.hero figcaption{
+  font-size:.72rem;
+  color:var(--muted);
+  font-style:italic;
+  padding:6px 0 0;
+  border-bottom:1px solid var(--line);
+  padding-bottom:8px;
+}
+
+/* ---- Takeaway ---- */
+.takeaway{
+  background:var(--accent-lt);
+  border-left:4px solid var(--accent);
+  padding:18px 22px;
+  margin:24px 0;
+}
+.takeaway .lbl{
+  font-family:'Source Serif 4',Georgia,serif;
+  font-variant:small-caps;
+  font-size:.75rem;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:lowercase;
+  color:var(--accent);
+  margin-bottom:8px;
+}
+
+/* ---- Stats ---- */
+.stats{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0;}
+.stat{
+  flex:1 1 150px;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-top:3px solid var(--accent);
+  padding:14px 16px;
+}
+.stat b{
+  display:block;
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:1.7rem;
+  font-weight:700;
+  color:var(--accent);
+  line-height:1.1;
+}
+.stat span{font-size:.8rem;color:var(--muted);}
+
+/* ---- Body type ---- */
+h2{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:1.55rem;
+  font-weight:700;
+  margin:1.7em 0 .35em;
+  padding-top:.6em;
+  border-top:1px solid var(--line);
+  letter-spacing:-.01em;
+}
+h3{
+  font-family:'Source Serif 4',Georgia,serif;
+  font-size:1.1rem;
+  font-weight:600;
+  margin:1.3em 0 .3em;
+  color:var(--accent);
+}
+p{margin:.7em 0;}
+p.intro-drop::first-letter{
+  font-family:'Playfair Display',Georgia,serif;
+  font-size:3.4em;
+  font-weight:900;
+  float:left;
+  line-height:.82;
+  margin:.06em .12em 0 0;
+  color:var(--accent);
+}
+ul,ol{margin:.55em 0 .65em 1.3em;}
+li{margin:.35em 0;}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;}
+
+/* ---- Steps ---- */
+ol.steps{counter-reset:s;list-style:none;margin-left:0;}
+ol.steps li{
+  counter-increment:s;
+  position:relative;
+  padding:8px 0 8px 50px;
+  border-bottom:1px solid var(--line);
+}
+ol.steps li:last-child{border-bottom:0;}
+ol.steps li::before{
+  content:counter(s);
+  position:absolute;
+  left:0;
+  top:8px;
+  width:32px;
+  height:32px;
+  border-radius:50%;
+  background:var(--accent);
+  color:#fff;
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:700;
+  font-size:.95rem;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* ---- Table ---- */
+figure.tablewrap{margin:18px 0;overflow-x:auto;}
+.tablewrap figcaption{
+  font-size:.82rem;
+  color:var(--muted);
+  font-style:italic;
+  margin-bottom:7px;
+}
+table{width:100%;border-collapse:collapse;font-size:.88rem;}
+th,td{border:1px solid var(--line);padding:9px 13px;text-align:left;vertical-align:top;}
+th{
+  background:var(--chip);
+  color:var(--ink);
+  font-family:'Source Serif 4',Georgia,serif;
+  font-variant:small-caps;
+  font-weight:600;
+  letter-spacing:.06em;
+}
+tr:nth-child(even) td{background:var(--paper);}
+
+/* ---- Scope ---- */
+p.scope{
+  font-style:italic;
+  color:var(--muted);
+  font-size:.84rem;
+  margin:20px 0 6px;
+  border-top:1px solid var(--line);
+  padding-top:10px;
+}
+
+/* ---- Footer ---- */
+footer{
+  background:var(--ink);
+  color:#c9bfb2;
+  margin-top:40px;
+  padding:32px 0 52px;
+  font-size:.84rem;
+  line-height:1.6;
+}
+footer h4{
+  font-family:'Source Serif 4',Georgia,serif;
+  font-variant:small-caps;
+  font-size:.78rem;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:lowercase;
+  color:#e8dfd4;
+  margin:16px 0 8px;
+}
+footer a{color:#c9a0a9;text-underline-offset:2px;}
+footer ul{margin-left:1.1em;}
+footer .copy{
+  margin-top:22px;
+  border-top:1px solid #3a2e25;
+  padding-top:14px;
+  color:#8a7f74;
+  font-size:.78rem;
+  font-style:italic;
+}
+
+/* ---- Responsive ---- */
+@media(max-width:600px){
+  h1{font-size:1.8rem;}
+  .stats{flex-direction:column;}
+  .stat{flex:none;width:100%;}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <span class="kicker">Dining Directory Guide</span>
+    <h1>Melbourne Restaurants: How to shortlist, compare and book</h1>
+    <p class="updated">Last updated: November 2026</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <figure class="hero"><img src="melbourne-restaurants.webp" alt="melbourne restaurants in Best Melbourne Restaurants" width="1200" height="630" loading="eager" fetchpriority="high"><figcaption>Original illustration. Editorial illustration only.</figcaption></figure>
+  <div class="takeaway"><div class="lbl">Key takeaway</div><p>The directory behind this guide describes nine provider types for Melbourne dining and a simple search, compare and contact flow. Diners browse cross-checked listings, read reviews, view photos, compare services and pricing, then contact venues directly by call, email or quote form. Treat listings as a shortlisting tool rather than a booking confirmation: pick a category, narrow by suburb, compare profile substance, then confirm menus, trading details and availability with the venue.</p></div>
+  <p>For local buyers, <strong>melbourne restaurants</strong> a shortlist only becomes a booking once the venue confirms the details</p>
+  <div class="stats"><div class="stat"><b>9</b><span>provider types listed for Melbourne dining</span></div><div class="stat"><b>5</b><span>featured providers shown on the published page</span></div><div class="stat"><b>3</b><span>steps from search to direct contact</span></div></div>
+  <h2>Melbourne Restaurants Explained</h2>
+<p>Best melbourne publishes a free directory built around three moves: search by provider type or location, compare reviews, photos, services and pricing, then contact the business directly by call, email or a quote form. Read that way, <a href="https://cloudsites-hub.pages.dev/sites-01/melbourne-restaurants/">this melbourne guide</a> is an early-stage filter rather than a reservation system.</p><p>The practical value sits at the point where a broad idea, such as a group dinner or a date night, needs to become a short list of venues worth ringing. A listing can organise that search, but the venue remains the place to confirm what applies on the date, for the table size and for the menu. The Lucy Liu Kitchen and Bar listing, for example, refers readers to official venue information for menus, reservations and private dining or functions, which shows how a profile points outward rather than answering everything. Browsing is free, and the published flow ends with direct contact, so nothing between the diner and the venue replaces the confirmation call.</p>
+
+<h2>Nine provider types, one first filter</h2>
+<p>The published categories cover Asian, casual and family, fine dining, Italian, modern Australian, seafood, steak and grill, vegetarian and vegan, plus a general restaurants lane. That spread lets a diner start with the occasion rather than a single cuisine, which matters because a family dinner, a quiet booking and a group function need different checks even inside the same suburb.</p><ul><li><strong>Casual and family:</strong> check menu range, booking ease and whether the venue description fits the group.</li><li><strong>Fine dining:</strong> look for reservation details and whether private dining or functions are mentioned.</li><li><strong>Vegetarian and vegan, seafood, steak and grill:</strong> category fit matters, because the wrong shortlist wastes time before anyone sees a menu.</li></ul><p>Treat each category as a starting filter, not a guarantee of menu fit. The next step is always the venue profile, then the venue itself.</p>
+
+<h2>Suburb signals that answer a real dining question</h2>
+<p>Location filters earn their place when they answer a practical question about travel, group convenience or venue style. The published page lists popular searches that pair categories with suburbs, and those pairings are useful prompts rather than proof of even coverage.</p><ul><li>Asian restaurants: Richmond and Carlton.</li><li>Vegetarian and vegan: St Kilda, Richmond, Collingwood, Fitzroy and Carlton.</li><li>Seafood: Northcote, South Yarra, Docklands and Southbank.</li><li>Steakhouses: Glen Waverley.</li></ul><p>Read those as starting points. A waterfront-adjacent plan makes Docklands or Southbank worth checking for seafood, while an inner-north plan brings Fitzroy, Collingwood, Carlton, Richmond or Northcote into play when the category matches. Glen Waverley appears in the steak examples, so it is a practical base for that style of search. Because the categories are broad, a suburb filter works best after the occasion is settled, not before. The safer workflow stays suburb, profile, confirmation: shortlist an area only when it suits the group, then check live details before treating any venue as bookable.</p>
+
+<h2>Who this applies to</h2>
+<p>The flow suits several reader types, each with a different emphasis.</p><ul><li><strong>Diners planning a standard meal</strong> who want a short list fast, and mainly need category fit, location and booking ease.</li><li><strong>Groups and functions</strong> who need reservation details and private dining or function information confirmed directly, since assumptions can change the night.</li><li><strong>Diners with dietary priorities</strong>, where category fit for vegetarian and vegan, seafood or steak listings decides whether a shortlist is worth keeping.</li><li><strong>Venue owners</strong> reading their own listings, who can claim a free listing or upgrade to Pro for priority placement, photos and lead tracking.</li></ul><p>For owners, the useful lesson is that diners compare category fit, location, review context, photos, services and pricing before making contact. A complete profile reduces avoidable questions and makes the next action clearer. A shorter profile may still be relevant for any of these readers, but it usually needs more direct confirmation before it belongs on the final shortlist.</p>
+
+<h2>From shortlist to booking</h2>
+<p>The directory describes a three-step flow: search, compare, contact. What turns that flow into a confirmed table is verification, and the checks below carry most of the weight.</p><ul><li>Match the category against the meal actually wanted, then open each relevant profile.</li><li>Review photos, service notes and pricing cues, and read reviews for context rather than as a verdict.</li><li>Use the venue's direct contact path, by call, email or quote form, to confirm availability.</li><li>Ask about menus, private dining or functions whenever those details matter, and confirm current trading details before relying on a plan.</li></ul><p>Profile depth varies, because the published page says venues can claim a free listing or upgrade to Pro. Compare the substance of each profile instead of assuming equal detail, and treat a thinner listing as needing more direct confirmation. For the wider context behind this workflow, including how the categories and contact options are described, see <a href="https://cloudsites-hub.pages.dev/sites-01/melbourne-restaurants/">the full Melbourne dining directory guide</a>.</p>
+  <ol class="steps"><li><b>Settle the occasion first.</b> Decide whether the meal is casual, a family dinner, a group function or a sharper occasion, then pick the category lane that matches, because the occasion decides which checks matter.</li><li><b>Filter by suburb.</b> Use location filters only when they answer a real question about travel, group convenience or venue style, then shortlist areas that suit the group.</li><li><b>Compare profile substance.</b> Open each relevant profile and compare photos, service notes, pricing cues and review context, remembering that listing depth varies between free and Pro profiles.</li><li><b>Contact the venue directly.</b> Confirm availability, menus, trading details and any private dining or function needs by call, email or quote form before relying on the plan.</li></ol>
+  <figure class="tablewrap"><figcaption>Category lanes and the first check for each</figcaption><table><thead><tr><th>Category</th><th>First check before shortlisting</th></tr></thead><tbody><tr><td>Asian</td><td>Menu fit for the group, with Richmond and Carlton among listed searches</td></tr><tr><td>Casual and family</td><td>Menu range, booking ease and fit for the group</td></tr><tr><td>Fine dining</td><td>Reservation details, plus private dining or function information</td></tr><tr><td>Seafood</td><td>Suburb fit, with Docklands and Southbank among listed searches</td></tr><tr><td>Steak and grill</td><td>Glen Waverley appears in the published location examples</td></tr><tr><td>Vegetarian and vegan</td><td>Coverage across St Kilda, Richmond, Collingwood, Fitzroy and Carlton</td></tr></tbody></table></figure>
+  <h3>Common questions</h3>
+<p><b>Is the directory free to use?</b> Yes. The published page describes free directory browsing and free quotes, and venues can claim a free listing. Diners can search, compare and make contact without a fee being described.</p><p><b>Does a listing guarantee a booking?</b> No. A listing organises the search, but the venue confirms what applies to the date, table size and menu. Confirm availability and menus directly before relying on a plan.</p><p><b>How should reviews be used?</b> As context beside practical details. The directory asks diners to compare services and pricing as well, so a review score should sit next to photos, service notes and category fit rather than replace them.</p>
+  <p class="scope">Independent dining guide based on the published directory description; always confirm menus, trading details and availability with the venue.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h4>Sources and references</h4><ul></ul><h4>About</h4><p>This is an independent editorial guide. For the primary overview see <a href="https://cloudsites-hub.pages.dev/sites-01/melbourne-restaurants/">this melbourne restaurants guide</a>. This guide is editorial and is not the business itself.</p>
+    <p class="copy">Independent editorial guide. Last updated: November 2026.</p>
+  </div>
+</footer>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#article",
+      "isPartOf": {
+        "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#webpage"
+      },
+      "headline": "Melbourne Restaurants: How to shortlist, compare and book",
+      "description": "Melbourne Restaurants: Compare categories, suburbs and booking checks before you commit to a table. Compare options, costs, timing and practical checks before you.",
+      "image": {
+        "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#primaryimage"
+      },
+      "datePublished": "2026-11-29",
+      "dateModified": "2026-11-29",
+      "inLanguage": "en-AU",
+      "author": {
+        "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#publisher"
+      },
+      "publisher": {
+        "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#publisher"
+      },
+      "about": [],
+      "mentions": []
+    },
+    {
+      "@type": "WebPage",
+      "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#webpage",
+      "url": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "name": "Melbourne Restaurants: How to shortlist, compare and book",
+      "inLanguage": "en-AU",
+      "isPartOf": {
+        "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#website"
+      },
+      "primaryImageOfPage": {
+        "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#primaryimage"
+      },
+      "breadcrumb": {
+        "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#breadcrumb"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#website",
+      "url": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "name": "Best Melbourne Restaurants Guide",
+      "inLanguage": "en-AU",
+      "publisher": {
+        "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#publisher"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#primaryimage",
+      "url": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/melbourne-restaurants.webp",
+      "contentUrl": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/melbourne-restaurants.webp",
+      "caption": "melbourne restaurants in Best Melbourne Restaurants"
+    },
+    {
+      "@type": "Organization",
+      "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#publisher",
+      "name": "Best Melbourne Restaurants Editorial Guide",
+      "url": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Best Melbourne Restaurants Guide"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#howto",
+      "name": "How melbourne restaurants work",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Settle the occasion first",
+          "text": "Decide whether the meal is casual, a family dinner, a group function or a sharper occasion, then pick the category lane that matches, because the occasion decides which checks matter."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Filter by suburb",
+          "text": "Use location filters only when they answer a real question about travel, group convenience or venue style, then shortlist areas that suit the group."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Compare profile substance",
+          "text": "Open each relevant profile and compare photos, service notes, pricing cues and review context, remembering that listing depth varies between free and Pro profiles."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Contact the venue directly",
+          "text": "Confirm availability, menus, trading details and any private dining or function needs by call, email or quote form before relying on the plan."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is the directory free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The published page describes free directory browsing and free quotes, and venues can claim a free listing. Diners can search, compare and make contact without a fee being described."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a listing guarantee a booking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A listing organises the search, but the venue confirms what applies to the date, table size and menu. Confirm availability and menus directly before relying on a plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should reviews be used?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As context beside practical details. The directory asks diners to compare services and pricing as well, so a review score should sit next to photos, service notes and category fit rather than replace them."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

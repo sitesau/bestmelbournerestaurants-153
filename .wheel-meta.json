@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1017,
+  "structure": "umbrella",
+  "slug": "bestmelbournerestaurants-153",
+  "project": "melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e",
+  "parent_t1_ref": "bestmelbournerestaurants-011",
+  "node_role": "buffer",
+  "money_target": "bestmelbournerestaurants.com.au",
+  "primary_kw": "melbourne restaurants",
+  "intended_url": "http://melbourne-restaurants-4be0ad57112e4236f6e75541020e3a8ad7ad043e.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "e689bba6fd4c69d5",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/melbourne-restaurants/",
+      "anchor": "this melbourne restaurants guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
